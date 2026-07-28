@@ -2,7 +2,6 @@
 
 A real-time computer vision app that turns your webcam into an anime battle scene — hold up hand seals (Naruto/Jujutsu Kaisen-style finger combinations) and trigger fully procedural energy effects rendered live over your video feed.
 
-**[demo GIF/video goes here]**
 
 ### How it works
 - **Hand tracking**: [MediaPipe Hands](https://developers.google.com/mediapipe) extracts 21 landmarks per hand at 20+ FPS; per-finger extended/curled states are derived from landmark geometry (joint angles, thumb lateral position by handedness).
